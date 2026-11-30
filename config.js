@@ -2,7 +2,7 @@ module.exports = {
   ownerNumber: '62857211460676',
   ownerDisplay: '0857211460676',
   botNumber: '62888905114841',
-  botName: 'JOLLY BOT',
+  botName: 'Nori BOT',
   prefix: '!',
   ownerOnlyMode: false,
   dailyLimit: 25,
