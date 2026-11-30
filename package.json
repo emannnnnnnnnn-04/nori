@@ -1,7 +1,7 @@
 {
   "name": "jolly-bot-wa",
   "version": "1.0.0",
-  "description": "Jolly Bot WA",
+  "description": "Nori Bot WA",
   "main": "index.js",
   "scripts": { "start": "node index.js" },
   "dependencies": {
