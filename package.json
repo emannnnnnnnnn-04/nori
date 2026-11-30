@@ -1,0 +1,12 @@
+{
+  "name": "jolly-bot-wa",
+  "version": "1.0.0",
+  "description": "Jolly Bot WA",
+  "main": "index.js",
+  "scripts": { "start": "node index.js" },
+  "dependencies": {
+    "@whiskeysockets/【entity-baileys¦canonical_name=Baileys】": "^6.7.0",
+    "axios": "^1.7.0",
+    "pino": "^8.0.0"
+  }
+}
